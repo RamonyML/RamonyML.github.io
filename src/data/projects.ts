@@ -102,6 +102,24 @@ export const featuredProjects: FeaturedProjectData[] = [
 
 export const projects: Project[] = [
   {
+    title: "Handzo",
+    description:
+      "ERP fiscal-financeiro multi-tenant e white-label para PMEs brasileiras e escritórios de contabilidade, com clientes emitindo nota todos os dias. Emissão de NFS-e nos padrões Nacional (DPS) e ABRASF municipal, NF-e e CT-e, com cerca de doze camadas de validação antes de consumir numeração fiscal, porque número queimado abre buraco na série e não se conserta sozinho. Inclui Reforma Tributária (IBS/CBS, CST e cClassTrib), substituição de nota no padrão federal, conciliação bancária por Open Finance e cobrança recorrente. O diferencial é emitir nota fiscal pelo WhatsApp: o cliente descreve a nota no chat e recebe o PDF autorizado na mesma conversa.",
+    tags: ["React 18", "TypeScript", "Vite", "Tailwind", "shadcn/ui", "Supabase", "Edge Functions", "TanStack Query", "Pluggy", "Asaas", "Vercel"],
+    status: "ERP fiscal · DEVIA · Em produção",
+    note: "Produto da Hands Business, sob contrato da DEVIA. Código proprietário.",
+    stage: "producao",
+  },
+  {
+    title: "FISCO API",
+    description:
+      "Motor próprio de emissão fiscal que fala direto com a Receita Federal, as SEFAZ e as prefeituras, sem intermediário: NFS-e Nacional, NF-e, CT-e e MDF-e. Desde out/2026 emite notas reais para dezenas de empresas. Todo XML é conferido no leiaute oficial (XSD) e em centenas de regras de rejeição antes do envio. O certificado A1 fica num assinador isolado, protegido por KMS. A numeração é feita pelo servidor, com trava e idempotência, e cada rejeição real vira um teste de regressão. Já vem pronta para a Reforma Tributária (IBS/CBS).",
+    tags: ["Node.js", "TypeScript", "Fastify", "PostgreSQL", "AWS Lambda", "KMS", "Secrets Manager", "S3", "DynamoDB", "xml-crypto", "libxml2", "Vercel"],
+    status: "API fiscal · DEVIA · Em produção",
+    note: "Produto da DEVIA. Código proprietário.",
+    stage: "producao",
+  },
+  {
     title: "Gerador de O.S.",
     description:
       "CRM operacional de minha autoria para provedores de internet, criado e mantido por mim desde dezembro de 2023, em infraestrutura própria. Vai muito além de gerar Ordens de Serviço: hub de demandas do suporte, chamados internos no estilo GLPI, escala de turnos, agenda de visitas técnicas, base de condomínios, registro de upgrades e comissões, comunicados e gestão de usuários. O acesso é controlado em três camadas (guards de rota, regras do Firestore e Cloud Functions) por setor, hierarquia e papéis. O núcleo é a integração com o ERP MK Solutions: uma Cloud Function orquestra o atendimento de ponta a ponta (abre o protocolo, insere os comentários em sequência e cria a O.S.) por 8 endpoints REST, com as credenciais isoladas no Secret Manager. São 37 formulários, 170 variantes de O.S. e cerca de 70 mil linhas de TypeScript, com testes em Vitest. Foi usado diariamente pelo suporte técnico de um provedor de fibra óptica, onde reduziu o atendimento de 10–15 minutos para menos de 2.",

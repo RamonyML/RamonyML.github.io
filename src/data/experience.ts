@@ -7,6 +7,13 @@ export type ExperienceItem = {
 
 export const experience: ExperienceItem[] = [
   {
+    period: "ago. 2026 — atual",
+    title: "Desenvolvedor Full-Stack",
+    place: "DEVIA · Serviços e Desenvolvimento Tecnológico",
+    description:
+      "Desenvolve o Handzo (Hands Business), ERP fiscal-financeiro multi-tenant que emite NFS-e, NF-e e CT-e para empresas em dezenas de municípios. Desde out. 2026 é o desenvolvedor principal da FISCO API, motor próprio de emissão fiscal que fala direto com a Receita, as SEFAZ e as prefeituras, já em produção.",
+  },
+  {
     period: "ago. 2023 — jul. 2026",
     title: "Suporte Técnico N3 · Desenvolvedor Full-Stack",
     place: "MZ NET Fibra Óptica — Uberlândia, MG",
